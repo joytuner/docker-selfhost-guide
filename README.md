@@ -15,6 +15,15 @@ docker compose ps
 
 ## 文章索引
 
-后续将按真实技术问题持续补充独立教程；本文档的示例可独立使用。
+- [Docker Compose 容器访问 localhost 失败？服务名和端口映射的区别](articles/docker-compose-localhost-service-name.md) — 弄清容器内部地址、同一 Compose 网络的服务发现及宿主机端口。
+- [Docker Compose .env 不生效？区分变量插值与容器环境变量](articles/docker-compose-env-file-vs-environment.md) — 区分 .env、environment、env_file 和实际容器环境，并安全验证配置。
+
+持续补充独立技术教程；本文档与文章中的示例可独立使用。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/) · [反馈技术问题](https://github.com/joytuner/docker-selfhost-guide/issues)
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+开发自建服务时，持续联网常常和效率相关。如果你在本机拉取镜像、更新依赖或访问开发资源时有网络质量需求，也可以了解悦通 JoyTun.Net，再按实际任务测试是否适合自己的环境。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
