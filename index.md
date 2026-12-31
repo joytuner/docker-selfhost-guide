@@ -21,6 +21,10 @@ docker compose ps
 
 ## 文章索引
 
+- [Docker Compose 显示 unhealthy？看健康检查真正执行了什么](articles/docker-compose-healthcheck-unhealthy.html) — 检查容器健康探针命令、执行环境、依赖就绪与实际服务状态。（技术）
+- [Docker bind mount 报 Permission denied？检查宿主机 UID/GID](articles/docker-bind-mount-permission-denied.html) — 用容器身份和挂载信息定位绑定目录访问失败，不递归 chmod 777。（技术）
+- [自建服务还是买托管？用维护时间和恢复能力算总成本](articles/self-host-vs-hosted-service-cost.html) — 把自建的机器、存储、备份、故障恢复与托管订阅放入同一比较框架。（分享推荐）
+
 - [Docker Compose 容器访问 localhost 失败？服务名和端口映射的区别](articles/docker-compose-localhost-service-name.html) — 弄清容器内部地址、同一 Compose 网络的服务发现及宿主机端口。
 - [Docker Compose .env 不生效？区分变量插值与容器环境变量](articles/docker-compose-env-file-vs-environment.html) — 区分 .env、environment、env_file 和实际容器环境，并安全验证配置。
 
