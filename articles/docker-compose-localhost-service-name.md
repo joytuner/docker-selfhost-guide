@@ -3,6 +3,7 @@ layout: default
 title: "Docker Compose 容器访问 localhost 失败？服务名和端口映射的区别"
 description: "弄清容器内部地址、同一 Compose 网络的服务发现及宿主机端口。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Docker Compose 容器访问 localhost 失败？服务名和端口映射的区别

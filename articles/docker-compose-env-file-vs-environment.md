@@ -3,6 +3,7 @@ layout: default
 title: "Docker Compose .env 不生效？区分变量插值与容器环境变量"
 description: "区分 .env、environment、env_file 和实际容器环境，并安全验证配置。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Docker Compose .env 不生效？区分变量插值与容器环境变量

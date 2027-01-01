@@ -3,6 +3,7 @@ layout: default
 title: "个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级"
 description: "根据可用节点、故障恢复与维护成本选部署方式。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级

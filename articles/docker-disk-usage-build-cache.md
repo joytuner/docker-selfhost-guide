@@ -3,6 +3,7 @@ layout: default
 title: "Docker 占满磁盘，先查镜像、容器、卷还是构建缓存"
 description: "使用 docker system df 和宿主机磁盘工具区分可清理对象。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Docker 占满磁盘，先查镜像、容器、卷还是构建缓存

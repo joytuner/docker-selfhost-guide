@@ -3,6 +3,7 @@ layout: default
 title: "Docker bind mount 报 Permission denied？检查宿主机 UID/GID"
 description: "用容器身份和挂载信息定位绑定目录访问失败，不递归 chmod 777。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Docker bind mount 报 Permission denied？检查宿主机 UID/GID

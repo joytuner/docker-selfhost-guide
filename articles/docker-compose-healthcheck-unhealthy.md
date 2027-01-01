@@ -3,6 +3,7 @@ layout: default
 title: "Docker Compose 显示 unhealthy？看健康检查真正执行了什么"
 description: "检查容器健康探针命令、执行环境、依赖就绪与实际服务状态。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Docker Compose 显示 unhealthy？看健康检查真正执行了什么

@@ -3,6 +3,7 @@ layout: default
 title: "Docker 容器突然重启？用 inspect 和 logs 区分退出原因"
 description: "查看容器退出状态和近期日志，避免直接删掉容器重建。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Docker 容器突然重启？用 inspect 和 logs 区分退出原因
