@@ -23,4 +23,4 @@ docker logs --since 20m --tail 200 mycontainer
 ## 参考与延伸
 
 - [官方文档或技术标准](https://docs.docker.com/reference/cli/docker/container/logs/)
-- [Docker 占满磁盘，先查镜像、容器、卷还是构建缓存](https://joytuner.github.io/docker-selfhost-guide/articles/docker-disk-usage-build-cache.html)
+- [Docker 占满磁盘，先查镜像、容器、卷还是构建缓存](https://docs.joytun.net/docker-selfhost-guide/articles/docker-disk-usage-build-cache.html)

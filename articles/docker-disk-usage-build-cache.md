@@ -28,4 +28,4 @@ docker volume ls
 ## 参考与延伸
 
 - [官方文档或技术标准](https://docs.docker.com/reference/cli/docker/system/df/)
-- [个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级](https://joytuner.github.io/docker-selfhost-guide/articles/docker-compose-vs-kubernetes-choice.html)
+- [个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级](https://docs.joytun.net/docker-selfhost-guide/articles/docker-compose-vs-kubernetes-choice.html)

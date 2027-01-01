@@ -1,7 +1,7 @@
 title: "Docker 与自建服务指南"
 description: "Docker Compose、容器网络、自托管服务及部署配置实战。"
 lang: zh-CN
-url: https://joytuner.github.io
+url: https://docs.joytun.net
 baseurl: /docker-selfhost-guide
 theme: jekyll-theme-cayman
 show_downloads: false

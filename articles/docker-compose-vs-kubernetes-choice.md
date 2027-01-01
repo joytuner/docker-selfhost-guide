@@ -23,4 +23,4 @@ Compose 不是高可用方案；单主机停电仍会导致全部服务不可用
 ## 参考与延伸
 
 - [官方文档或技术标准](https://docs.docker.com/compose/)
-- [Docker 容器突然重启？用 inspect 和 logs 区分退出原因](https://joytuner.github.io/docker-selfhost-guide/articles/docker-logs-since-container-restart.html)
+- [Docker 容器突然重启？用 inspect 和 logs 区分退出原因](https://docs.joytun.net/docker-selfhost-guide/articles/docker-logs-since-container-restart.html)
