@@ -21,6 +21,10 @@ docker compose ps
 
 ## 文章索引
 
+- [Docker 容器突然重启？用 inspect 和 logs 区分退出原因](articles/docker-logs-since-container-restart.html) — 查看容器退出状态和近期日志，避免直接删掉容器重建。（技术）
+- [Docker 占满磁盘，先查镜像、容器、卷还是构建缓存](articles/docker-disk-usage-build-cache.html) — 使用 docker system df 和宿主机磁盘工具区分可清理对象。（技术）
+- [个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级](articles/docker-compose-vs-kubernetes-choice.html) — 根据可用节点、故障恢复与维护成本选部署方式。（分享推荐）
+
 - [Docker Compose 显示 unhealthy？看健康检查真正执行了什么](articles/docker-compose-healthcheck-unhealthy.html) — 检查容器健康探针命令、执行环境、依赖就绪与实际服务状态。（技术）
 - [Docker bind mount 报 Permission denied？检查宿主机 UID/GID](articles/docker-bind-mount-permission-denied.html) — 用容器身份和挂载信息定位绑定目录访问失败，不递归 chmod 777。（技术）
 - [自建服务还是买托管？用维护时间和恢复能力算总成本](articles/self-host-vs-hosted-service-cost.html) — 把自建的机器、存储、备份、故障恢复与托管订阅放入同一比较框架。（分享推荐）
