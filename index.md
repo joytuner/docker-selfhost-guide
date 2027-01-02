@@ -2,7 +2,7 @@
 layout: default
 title: "Docker 与自建服务指南"
 description: "Docker Compose、容器网络、自托管服务及部署配置实战。"
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Docker 与自建服务指南
@@ -21,6 +21,10 @@ docker compose ps
 前者校验配置，后者观察当前服务情况。普通 docker compose config 还可以显示解析后的配置以检查环境变量替换，但输出可能含有敏感环境变量，切勿把它原样公开。上线前确认数据卷与端口映射，并避免在无备份的情况下执行 docker compose down -v。参考 [Docker Compose config 文档](https://docs.docker.com/reference/cli/docker/compose/config/)。
 
 ## 文章索引
+
+- [Docker Compose 启动报 Bind for 0.0.0.0 failed: port is already allocated？](articles/docker-compose-port-in-use-bind.html) — 定位宿主机端口冲突，区分容器内部端口与发布端口。（技术）
+- [Docker build 一直 Sending build context？用 .dockerignore 减少上下文](articles/docker-build-context-large-dockerignore.html) — 检查构建上下文范围，避免缓存、Git 历史和私密文件进入镜像构建。（技术）
+- [Docker 镜像下载慢：可信镜像缓存和网络服务怎么选择？](articles/container-image-mirror-cache-network.html) — 按构建重复率、镜像来源、认证与网络连接决定是否需缓存或排错。（分享推荐）
 
 - [Docker 容器突然重启？用 inspect 和 logs 区分退出原因](articles/docker-logs-since-container-restart.html) — 查看容器退出状态和近期日志，避免直接删掉容器重建。（技术）
 - [Docker 占满磁盘，先查镜像、容器、卷还是构建缓存](articles/docker-disk-usage-build-cache.html) — 使用 docker system df 和宿主机磁盘工具区分可清理对象。（技术）

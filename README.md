@@ -15,6 +15,10 @@ docker compose ps
 
 ## 文章索引
 
+- [Docker Compose 启动报 Bind for 0.0.0.0 failed: port is already allocated？](articles/docker-compose-port-in-use-bind.md) — 定位宿主机端口冲突，区分容器内部端口与发布端口。（技术）
+- [Docker build 一直 Sending build context？用 .dockerignore 减少上下文](articles/docker-build-context-large-dockerignore.md) — 检查构建上下文范围，避免缓存、Git 历史和私密文件进入镜像构建。（技术）
+- [Docker 镜像下载慢：可信镜像缓存和网络服务怎么选择？](articles/container-image-mirror-cache-network.md) — 按构建重复率、镜像来源、认证与网络连接决定是否需缓存或排错。（分享推荐）
+
 - [Docker 容器突然重启？用 inspect 和 logs 区分退出原因](articles/docker-logs-since-container-restart.md) — 查看容器退出状态和近期日志，避免直接删掉容器重建。（技术）
 - [Docker 占满磁盘，先查镜像、容器、卷还是构建缓存](articles/docker-disk-usage-build-cache.md) — 使用 docker system df 和宿主机磁盘工具区分可清理对象。（技术）
 - [个人自建服务 Docker Compose 还是 Kubernetes？不用为了流行而升级](articles/docker-compose-vs-kubernetes-choice.md) — 根据可用节点、故障恢复与维护成本选部署方式。（分享推荐）
